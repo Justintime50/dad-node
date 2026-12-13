@@ -6,10 +6,7 @@ jobs:
   lint:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
-      - uses: actions/setup-node@v6
-        with:
-          node-version: '24'
+      - uses: justintime50/composite-actions/bootstrap-node@v1
       - name: Install dependencies
         run: npm install
       - name: Run Eslint
@@ -22,8 +19,7 @@ jobs:
       matrix:
         nodeversion: ['16', '18', '20', '22', '24']
     steps:
-      - uses: actions/checkout@v5
-      - uses: actions/setup-node@v6
+      - uses: justintime50/composite-actions/bootstrap-node@v1
         with:
           node-version: ${{ matrix.nodeversion }}
       - name: Install dependencies
@@ -36,10 +32,7 @@ jobs:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
-      - uses: actions/setup-node@v6
-        with:
-          node-version: '24'
+      - uses: justintime50/composite-actions/bootstrap-node@v1
       - name: Install dependencies
         run: |
           npm install
