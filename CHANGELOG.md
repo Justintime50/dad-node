@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## v6.0.1 (2026-12-12)
+
+- Bumps dependencies
+
 ## v6.0.0 (2025-08-05)
 
 - Converts project to module, uses import/export syntax
