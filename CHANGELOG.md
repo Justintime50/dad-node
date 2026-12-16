@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## v6.0.2 (2026-12-15)
+
+- Fixes the CLI printing a Promise instead of a random address
+
 ## v6.0.1 (2026-12-12)
 
 - Bumps dependencies
