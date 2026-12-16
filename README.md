@@ -97,11 +97,11 @@ dad US_UT
 import { isoCountryCodes, list, random } from 'dad-tool';
 
 // Grab a random Utah address
-const address = random('US_UT');
+const address = await random('US_UT');
 console.log(address);
 
 // Alternatively, grab the entire Utah list
-const addresses = list('US_UT');
+const addresses = await list('US_UT');
 console.log(addresses);
 
 // Get the list of all ISO country codes
