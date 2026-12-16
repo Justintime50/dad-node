@@ -11,11 +11,6 @@ const cliPath = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'c
 
 describe('CLI Implementation', function () {
   it('prints a random address from the US_UT list to console', async function () {
-    process.argv[2] = 'US_UT';
-    await import('../cli.js');
-  });
-
-  it('prints an address object instead of a Promise', async function () {
     const { stdout } = await execFileAsync(process.execPath, [cliPath, 'US_UT']);
     assert.notInclude(stdout, 'Promise');
     assert.include(stdout, "state: 'UT'");
