@@ -105,7 +105,7 @@ const addresses = await list('US_UT');
 console.log(addresses);
 
 // Get the list of all ISO country codes
-const isoData = isoCountryCodes();
+const isoData = await isoCountryCodes();
 for (let i = 0; i < isoData.length; i++) {
   console.log(JSON.stringify(isoData[i], null, 4));
 }
