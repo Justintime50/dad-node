@@ -1,5 +1,4 @@
-/* eslint-env node, mocha */
-import { assert, expect } from 'chai';
+import { assert, beforeAll, describe, expect, it } from 'vitest';
 
 import { list, random } from '../index.js';
 
@@ -7,7 +6,7 @@ describe('US AZ Address Data', function () {
   let address;
   let addresses;
 
-  before(async function () {
+  beforeAll(async function () {
     address = await random('US_AZ');
     addresses = await list('US_AZ');
   });
@@ -28,7 +27,16 @@ describe('US AZ Address Data', function () {
 
   it('ensures the data structure of all AZ addresses are uniform', function () {
     addresses.forEach(function (singleAddress) {
-      expect(singleAddress).to.contain.all.keys('street1', 'street2', 'city', 'state', 'zip', 'country');
+      expect(singleAddress).toEqual(
+        expect.objectContaining({
+          street1: expect.any(String),
+          street2: expect.any(String),
+          city: expect.any(String),
+          state: expect.any(String),
+          zip: expect.any(String),
+          country: expect.any(String),
+        })
+      );
     });
   });
 });
@@ -37,7 +45,7 @@ describe('US CA Address Data', function () {
   let address;
   let addresses;
 
-  before(async function () {
+  beforeAll(async function () {
     address = await random('US_CA');
     addresses = await list('US_CA');
   });
@@ -58,7 +66,16 @@ describe('US CA Address Data', function () {
 
   it('ensures the data structure of all CA addresses are uniform', function () {
     addresses.forEach(function (singleAddress) {
-      expect(singleAddress).to.contain.all.keys('street1', 'street2', 'city', 'state', 'zip', 'country');
+      expect(singleAddress).toEqual(
+        expect.objectContaining({
+          street1: expect.any(String),
+          street2: expect.any(String),
+          city: expect.any(String),
+          state: expect.any(String),
+          zip: expect.any(String),
+          country: expect.any(String),
+        })
+      );
     });
   });
 });
@@ -67,7 +84,7 @@ describe('US ID Address Data', function () {
   let address;
   let addresses;
 
-  before(async function () {
+  beforeAll(async function () {
     address = await random('US_ID');
     addresses = await list('US_ID');
   });
@@ -88,7 +105,16 @@ describe('US ID Address Data', function () {
 
   it('ensures the data structure of all ID addresses are uniform', function () {
     addresses.forEach(function (singleAddress) {
-      expect(singleAddress).to.contain.all.keys('street1', 'street2', 'city', 'state', 'zip', 'country');
+      expect(singleAddress).toEqual(
+        expect.objectContaining({
+          street1: expect.any(String),
+          street2: expect.any(String),
+          city: expect.any(String),
+          state: expect.any(String),
+          zip: expect.any(String),
+          country: expect.any(String),
+        })
+      );
     });
   });
 });
@@ -97,7 +123,7 @@ describe('US KS Address Data', function () {
   let address;
   let addresses;
 
-  before(async function () {
+  beforeAll(async function () {
     address = await random('US_KS');
     addresses = await list('US_KS');
   });
@@ -118,7 +144,16 @@ describe('US KS Address Data', function () {
 
   it('ensures the data structure of all KS addresses are uniform', function () {
     addresses.forEach(function (singleAddress) {
-      expect(singleAddress).to.contain.all.keys('street1', 'street2', 'city', 'state', 'zip', 'country');
+      expect(singleAddress).toEqual(
+        expect.objectContaining({
+          street1: expect.any(String),
+          street2: expect.any(String),
+          city: expect.any(String),
+          state: expect.any(String),
+          zip: expect.any(String),
+          country: expect.any(String),
+        })
+      );
     });
   });
 });
@@ -127,7 +162,7 @@ describe('US NV Address Data', function () {
   let address;
   let addresses;
 
-  before(async function () {
+  beforeAll(async function () {
     address = await random('US_NV');
     addresses = await list('US_NV');
   });
@@ -148,7 +183,16 @@ describe('US NV Address Data', function () {
 
   it('ensures the data structure of all NV addresses are uniform', function () {
     addresses.forEach(function (singleAddress) {
-      expect(singleAddress).to.contain.all.keys('street1', 'street2', 'city', 'state', 'zip', 'country');
+      expect(singleAddress).toEqual(
+        expect.objectContaining({
+          street1: expect.any(String),
+          street2: expect.any(String),
+          city: expect.any(String),
+          state: expect.any(String),
+          zip: expect.any(String),
+          country: expect.any(String),
+        })
+      );
     });
   });
 });
@@ -157,7 +201,7 @@ describe('US NY Address Data', function () {
   let address;
   let addresses;
 
-  before(async function () {
+  beforeAll(async function () {
     address = await random('US_NY');
     addresses = await list('US_NY');
   });
@@ -178,7 +222,16 @@ describe('US NY Address Data', function () {
 
   it('ensures the data structure of all NY addresses are uniform', function () {
     addresses.forEach(function (singleAddress) {
-      expect(singleAddress).to.contain.all.keys('street1', 'street2', 'city', 'state', 'zip', 'country');
+      expect(singleAddress).toEqual(
+        expect.objectContaining({
+          street1: expect.any(String),
+          street2: expect.any(String),
+          city: expect.any(String),
+          state: expect.any(String),
+          zip: expect.any(String),
+          country: expect.any(String),
+        })
+      );
     });
   });
 });
@@ -187,7 +240,7 @@ describe('US OR Address Data', function () {
   let address;
   let addresses;
 
-  before(async function () {
+  beforeAll(async function () {
     address = await random('US_OR');
     addresses = await list('US_OR');
   });
@@ -208,7 +261,16 @@ describe('US OR Address Data', function () {
 
   it('ensures the data structure of all OR addresses are uniform', function () {
     addresses.forEach(function (singleAddress) {
-      expect(singleAddress).to.contain.all.keys('street1', 'street2', 'city', 'state', 'zip', 'country');
+      expect(singleAddress).toEqual(
+        expect.objectContaining({
+          street1: expect.any(String),
+          street2: expect.any(String),
+          city: expect.any(String),
+          state: expect.any(String),
+          zip: expect.any(String),
+          country: expect.any(String),
+        })
+      );
     });
   });
 });
@@ -217,7 +279,7 @@ describe('US TX Address Data', function () {
   let address;
   let addresses;
 
-  before(async function () {
+  beforeAll(async function () {
     address = await random('US_TX');
     addresses = await list('US_TX');
   });
@@ -238,7 +300,16 @@ describe('US TX Address Data', function () {
 
   it('ensures the data structure of all TX addresses are uniform', function () {
     addresses.forEach(function (singleAddress) {
-      expect(singleAddress).to.contain.all.keys('street1', 'street2', 'city', 'state', 'zip', 'country');
+      expect(singleAddress).toEqual(
+        expect.objectContaining({
+          street1: expect.any(String),
+          street2: expect.any(String),
+          city: expect.any(String),
+          state: expect.any(String),
+          zip: expect.any(String),
+          country: expect.any(String),
+        })
+      );
     });
   });
 });
@@ -247,7 +318,7 @@ describe('US UT Address Data', function () {
   let address;
   let addresses;
 
-  before(async function () {
+  beforeAll(async function () {
     address = await random('US_UT');
     addresses = await list('US_UT');
   });
@@ -268,7 +339,16 @@ describe('US UT Address Data', function () {
 
   it('ensures the data structure of all UT addresses are uniform', function () {
     addresses.forEach(function (singleAddress) {
-      expect(singleAddress).to.contain.all.keys('street1', 'street2', 'city', 'state', 'zip', 'country');
+      expect(singleAddress).toEqual(
+        expect.objectContaining({
+          street1: expect.any(String),
+          street2: expect.any(String),
+          city: expect.any(String),
+          state: expect.any(String),
+          zip: expect.any(String),
+          country: expect.any(String),
+        })
+      );
     });
   });
 });
@@ -277,7 +357,7 @@ describe('US WA Address Data', function () {
   let address;
   let addresses;
 
-  before(async function () {
+  beforeAll(async function () {
     address = await random('US_WA');
     addresses = await list('US_WA');
   });
@@ -298,7 +378,16 @@ describe('US WA Address Data', function () {
 
   it('ensures the data structure of all WA addresses are uniform', function () {
     addresses.forEach(function (singleAddress) {
-      expect(singleAddress).to.contain.all.keys('street1', 'street2', 'city', 'state', 'zip', 'country');
+      expect(singleAddress).toEqual(
+        expect.objectContaining({
+          street1: expect.any(String),
+          street2: expect.any(String),
+          city: expect.any(String),
+          state: expect.any(String),
+          zip: expect.any(String),
+          country: expect.any(String),
+        })
+      );
     });
   });
 });

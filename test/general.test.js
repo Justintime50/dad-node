@@ -1,5 +1,4 @@
-/* eslint-env node, mocha */
-import { assert } from 'chai';
+import { assert, describe, it } from 'vitest';
 
 import { random } from '../index.js';
 
