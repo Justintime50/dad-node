@@ -1,5 +1,14 @@
 # CHANGELOG
 
+## v7.0.0 (2026-12-28)
+
+- BREAKING: Drops support for Node 16, 18 and 20
+- Fixes ISO country codes failing to load when the working directory is not the package root
+- Removes tests, workflow files and dad tooling from the published npm package
+- Switches tests from Mocha, Chai and c8 to Vitest
+- Bumps development dependencies and the Codecov GitHub Action
+- Fixes the README referring to a `data` directory instead of the `dad` submodule
+
 ## v6.0.2 (2026-12-15)
 
 - Fixes the CLI printing a Promise instead of a random address

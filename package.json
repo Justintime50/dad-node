@@ -1,6 +1,6 @@
 {
   "name": "dad-tool",
-  "version": "6.0.2",
+  "version": "7.0.0",
   "description": "Dummy Address Data (DAD) - Retrieve real addresses from all around the world.",
   "main": "index.js",
   "files": [
