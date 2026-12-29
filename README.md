@@ -31,7 +31,7 @@ Address objects will look like the [sample below](#sample-address-object). The d
 
 Attempts have been made to verify addresses and ensure that street1, city, state, and zip are present on all records. Some lists may be shorter than others to avoid complexity or because of a lack of accurate data.
 
-The following files can be found in the `data` directory.
+The following files can be found in the `dad` submodule.
 
 ## Australia
 

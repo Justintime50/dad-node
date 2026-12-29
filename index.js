@@ -25,6 +25,6 @@ export async function random(data) {
 
 // Get a list of all ISO country codes
 export async function isoCountryCodes() {
-  const fileContent = await fs.readFile('./dad/src/other/country-codes.min.json', 'utf-8');
+  const fileContent = await fs.readFile(join(__dirname, 'dad/src/other/country-codes.min.json'), 'utf-8');
   return JSON.parse(fileContent);
 }

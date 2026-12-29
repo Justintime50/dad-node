@@ -1,0 +1,11 @@
+import { defineConfig } from 'vitest/config';
+
+export default defineConfig({
+  test: {
+    include: ['test/**/*.test.js'],
+    coverage: {
+      include: ['cli.js', 'index.js', 'lib/**'],
+      reporter: ['text', 'lcov'],
+    },
+  },
+});
